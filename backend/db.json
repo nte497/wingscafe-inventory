@@ -1,0 +1,162 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Fat Cake",
+      "price": 10,
+      "quantity": 20,
+      "sold": 0,
+      "image": "/images/Wings.jpg",
+      "description": "Delicious fat cakes",
+      "category": "Snacks"
+    },
+    {
+      "id": 2,
+      "name": "Russian",
+      "price": 8,
+      "quantity": 15,
+      "sold": 0,
+      "image": "/images/Russian.jpg",
+      "description": "Tasty Russian sausage",
+      "category": "Snacks"
+    },
+    {
+      "id": 3,
+      "name": "Fries",
+      "price": 20,
+      "quantity": 25,
+      "sold": 0,
+      "image": "/images/fries.webp",
+      "description": "Crispy french fries",
+      "category": "Sides"
+    },
+    {
+      "id": 4,
+      "name": "Burger",
+      "price": 35,
+      "quantity": 18,
+      "sold": 0,
+      "image": "/images/Burger.avif",
+      "description": "Juicy beef burger",
+      "category": "Main"
+    },
+    {
+      "id": 5,
+      "name": "Chinese Food",
+      "price": 20,
+      "quantity": 11,
+      "sold": 1,
+      "image": "/images/Chinese Food.jpg",
+      "description": "Authentic Chinese cuisine",
+      "category": "Main",
+      "initialQuantity": 12
+    },
+    {
+      "id": 6,
+      "name": "Papa, Moroho & Chicken",
+      "price": 40,
+      "quantity": 2,
+      "sold": 8,
+      "image": "/images/Papa.jpg",
+      "description": "Traditional meal with pap, vegetables and chicken",
+      "category": "Main",
+      "initialQuantity": 10
+    },
+    {
+      "id": 7,
+      "name": "Rice & Chicken Stew",
+      "price": 45,
+      "quantity": 1,
+      "sold": 14,
+      "image": "/images/Rice.jpg",
+      "description": "Flavorful rice with chicken stew",
+      "category": "Main",
+      "initialQuantity": 15
+    },
+    {
+      "id": 8,
+      "name": "Coke Can",
+      "price": 15,
+      "quantity": 19,
+      "sold": 11,
+      "image": "/images/coke.webp",
+      "description": "Refreshing Coca-Cola",
+      "category": "Beverages",
+      "initialQuantity": 30
+    },
+    {
+      "id": 9,
+      "name": "Popcorns",
+      "price": 5,
+      "quantity": 20,
+      "sold": 0,
+      "image": "/images/Popcorns.webp",
+      "description": "Buttery popcorn",
+      "category": "Snacks"
+    },
+    {
+      "id": 10,
+      "name": "Dunked Wings",
+      "price": 30,
+      "quantity": 15,
+      "sold": 0,
+      "image": "/images/Wings.png",
+      "description": "Crispy chicken wings",
+      "category": "Main"
+    },
+    {
+      "id": 11,
+      "name": "Salad",
+      "price": 18,
+      "quantity": 12,
+      "sold": 0,
+      "image": "/images/Salad.jpg",
+      "description": "Fresh garden salad",
+      "category": "Sides"
+    },
+    {
+      "id": 12,
+      "name": "Kota",
+      "price": 25,
+      "quantity": 15,
+      "sold": 0,
+      "image": "/images/Kota.jpeg",
+      "description": "Popular South African street food",
+      "category": "Main"
+    }
+  ],
+  "sales": [
+    {
+      "id": 1757778056219.238,
+      "name": "Chinese Food",
+      "quantitySold": 1,
+      "price": 20,
+      "revenue": 20,
+      "time": "9/13/2025, 8:40:56 AM"
+    },
+    {
+      "id": 1757778056219.2314,
+      "name": "Papa, Moroho & Chicken",
+      "quantitySold": 8,
+      "price": 40,
+      "revenue": 320,
+      "time": "9/13/2025, 8:40:56 AM"
+    },
+    {
+      "id": 1757778056219.9495,
+      "name": "Rice & Chicken Stew",
+      "quantitySold": 14,
+      "price": 45,
+      "revenue": 630,
+      "time": "9/13/2025, 8:40:56 AM"
+    },
+    {
+      "id": 1757778056219.5579,
+      "name": "Coke Can",
+      "quantitySold": 11,
+      "price": 15,
+      "revenue": 165,
+      "time": "9/13/2025, 8:40:56 AM"
+    }
+  ]
+}
